@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nisa QA Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+    
+    /* Warna biru pastel */
+    .pastel-blue-bg {
+      background: linear-gradient(135deg, #e6f2ff 0%, #d6e9ff 100%);
+    }
+    
+    .pastel-blue-dark {
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    }
+    
+    .pastel-blue-light {
+      background: #f0f8ff;
+    }
+    
+    .pastel-blue-card {
+      background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
+    }
+    
+    .text-pastel-blue {
+      color: #005f73;
+    }
+    
+    .bg-pastel-blue {
+      background-color: #005f73;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans scroll-smooth">
+<!-- ===== Navbar ===== -->
+<nav class="fixed w-full bg-gradient-to-r from-blue-50 to-blue-100 shadow-sm z-50">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3">
+      <div>
+        <h1 class="font-bold text-lg text-[#005f73]">Nisa QA</h1>
+        <p class="text-xs text-gray-500 -mt-1">Quality Assurance Specialist</p>
+      </div>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8 text-sm font-medium">
+      <a href="#about" class="text-gray-700 hover:text-[#005f73] font-semibold transition duration-300">About</a>
+      <a href="#qa" class="text-gray-700 hover:text-[#005f73] font-semibold transition duration-300">QA Projects</a>
+      <a href="#skills" class="text-gray-700 hover:text-[#005f73] font-semibold transition duration-300">Skills</a>
+      <a href="#project" class="text-gray-700 hover:text-[#005f73] font-semibold transition duration-300">Project Experience</a>
+      <a href="#contact" class="text-gray-700 hover:text-[#005f73] font-semibold transition duration-300">Contact</a>
+    </div>
+    
+    <!-- Mobile menu button -->
+    <button id="mobile-menu-button" class="md:hidden text-[#005f73] focus:outline-none" aria-label="Toggle menu">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+  </div>
+  
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden bg-white shadow-lg hidden transition-all duration-300">
+    <div class="flex flex-col space-y-4 p-6">
+      <a href="#about" class="text-gray-700 hover:text-[#005f73] font-medium py-2 px-4 rounded-lg hover:bg-blue-50 transition">About</a>
+      <a href="#qa" class="text-gray-700 hover:text-[#005f73] font-medium py-2 px-4 rounded-lg hover:bg-blue-50 transition">QA Projects</a>
+      <a href="#skills" class="text-gray-700 hover:text-[#005f73] font-medium py-2 px-4 rounded-lg hover:bg-blue-50 transition">Skills</a>
+      <a href="#project" class="text-gray-700 hover:text-[#005f73] font-medium py-2 px-4 rounded-lg hover:bg-blue-50 transition">Project Experience</a>
+      <a href="#contact" class="text-gray-700 hover:text-[#005f73] font-medium py-2 px-4 rounded-lg hover:bg-blue-50 transition">Contact</a>
+    </div>
+  </div>
+</nav>
+
+  <!-- ===== Hero Section ===== -->
+  <header class="pt-32 pb-24 pastel-blue-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+        <!-- Konten Teks -->
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight text-[#005f73]">
+            Nur Annisahaq
+          </h1>
+          
+          <p class="text-xl mb-8 leading-relaxed text-gray-700">
+            Quality Assurance Enthusiast <br/>
+            <span class="text-[#0077b6] font-semibold">with Project Management Background</span>
+          </p>
+          
+          <p class="text-lg mb-8 text-gray-600 max-w-lg">
+            Computer Science undergraduate focused on manual testing, bug reporting,
+            and validating system behavior to ensure accurate and reliable software.
+          </p>
+          
+          <div class="flex flex-wrap gap-4">
+            <a href="#qa" 
+               class="bg-gradient-to-r from-[#005f73] to-[#0077b6] text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition duration-300 flex items-center">
+              <i class="fas fa-bug mr-2"></i>
+              View QA Projects
+            </a>
+            <a href="https://github.com/Nrannshq09"
+               class="border-2 border-[#005f73] text-[#005f73] px-8 py-3 rounded-full font-semibold hover:bg-[#005f73] hover:text-white transition duration-300 flex items-center">
+              <i class="fab fa-github mr-2"></i>
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+        
+        <!-- Card Dekoratif -->
+        <div class="fade-in">
+          <div class="pastel-blue-card rounded-2xl p-8 shadow-xl">
+            <div class="flex items-center mb-6">
+              <div class="w-12 h-12 bg-[#005f73] rounded-full flex items-center justify-center text-white mr-4">
+                <i class="fas fa-crosshairs"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-[#005f73]">What I Focus On</h3>
+            </div>
+            
+            <ul class="space-y-4">
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm">
+                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                  <i class="fas fa-flask text-[#005f73]"></i>
+                </div>
+                <span class="font-medium text-gray-700">Manual & Functional Testing</span>
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm">
+                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                  <i class="fas fa-bug text-[#005f73]"></i>
+                </div>
+                <span class="font-medium text-gray-700">Bug Reporting via GitHub Issues</span>
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm">
+                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                  <i class="fas fa-clipboard-check text-[#005f73]"></i>
+                </div>
+                <span class="font-medium text-gray-700">Validation & Requirement Analysis</span>
+              </li>
+              <li class="flex items-center p-3 bg-white rounded-xl shadow-sm">
+                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                  <i class="fas fa-sync-alt text-[#005f73]"></i>
+                </div>
+                <span class="font-medium text-gray-700">Retesting & Quality Improvement</span>
+              </li>
+            </ul>
+            
+            <div class="mt-8 pt-6 border-t border-gray-200">
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="text-sm text-gray-500">Current Status</p>
+                  <p class="font-bold text-[#005f73]">Available for QA Projects</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<!-- ===== About Section ===== -->
+<section id="about" class="py-20 bg-gradient-to-b from-white to-blue-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 fade-in">
+      <div class="inline-flex items-center justify-center mb-4">
+        <div class="w-20 h-1 bg-gradient-to-r from-[#005f73] to-[#0077b6] rounded-full"></div>
+        <div class="mx-4">
+          <i class="fas fa-user-circle text-4xl text-[#005f73]"></i>
+        </div>
+        <div class="w-20 h-1 bg-gradient-to-r from-[#0077b6] to-[#005f73] rounded-full"></div>
+      </div>
+      <h2 class="text-4xl font-bold text-[#005f73] mb-6">About Me</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        A dedicated <span class="font-semibold text-[#005f73]">Quality Assurance Specialist</span> with a Computer Science background, passionate about delivering flawless software through meticulous testing and analysis.
+      </p>
+    </div>
+    
+    <div class="grid lg:grid-cols-3 gap-10 items-start">
+      <!-- Kolom 1: Foto Profil -->
+      <div class="lg:col-span-1 fade-in">
+        <div class="relative group">
+          <!-- Foto Profil dengan Frame Dekoratif -->
+          <div class="relative z-10 bg-gradient-to-br from-[#005f73] to-[#0077b6] p-1 rounded-2xl shadow-2xl transform group-hover:-translate-y-2 transition-transform duration-500">
+            <div class="bg-white rounded-xl overflow-hidden">
+              <img 
+                src="assets/nisa.png" 
+                alt="Nur Annisahaq - QA Specialist" 
+                class="w-full h-96 object-cover"
+              >
+            </div>
+          </div>
+          
+          <!-- Dekorasi Background -->
+          <div class="absolute -bottom-4 -right-4 w-full h-full bg-gradient-to-br from-blue-100 to-blue-200 rounded-2xl"></div>
+        </div>
+        
+        <!-- Info Kontak Cepat -->
+        <div class="mt-10 bg-white rounded-2xl shadow-lg p-6">
+          <h4 class="font-bold text-lg text-[#005f73] mb-4 flex items-center">
+            <i class="fas fa-info-circle mr-2"></i> Quick Info
+          </h4>
+          <div class="space-y-3">
+            <div class="flex items-center text-gray-600">
+              <i class="fas fa-graduation-cap text-[#005f73] w-6"></i>
+              <span class="ml-3">Computer Science Degree</span>
+            </div>
+            <div class="flex items-center text-gray-600">
+              <i class="fas fa-map-marker-alt text-[#005f73] w-6"></i>
+              <span class="ml-3">Indonesia</span>
+            </div>
+            <div class="flex items-center text-gray-600">
+              <i class="fas fa-briefcase text-[#005f73] w-6"></i>
+              <span class="ml-3">Available for Work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Kolom 2 & 3: Konten -->
+      <div class="lg:col-span-2 space-y-10">
+        <!-- My Journey Card -->
+        <div class="fade-in">
+          <div class="bg-gradient-to-br from-white to-blue-50 rounded-2xl shadow-xl p-8 border border-blue-100">
+            <div class="flex items-center mb-8">
+              <div class="w-14 h-14 bg-gradient-to-br from-[#005f73] to-[#0077b6] rounded-xl flex items-center justify-center text-white text-2xl mr-5">
+                <i class="fas fa-road"></i>
+              </div>
+              <div>
+                <h3 class="text-2xl font-bold text-[#005f73]">My Journey in QA</h3>
+                <p class="text-gray-500">From CS Student to QA Specialist</p>
+              </div>
+            </div>
+            
+            <div class="space-y-6">
+              <p class="text-gray-700 text-lg leading-relaxed">
+                As a Computer Science graduate, I discovered my passion for quality assurance while working on various software projects. I realized that <span class="font-semibold text-[#005f73]">building great software isn't just about writing code, but ensuring it works perfectly for users</span>.
+              </p>
+              
+              <p class="text-gray-700 text-lg leading-relaxed">
+                My journey evolved from simple bug reporting to comprehensive test planning. What excites me most is <span class="font-semibold text-[#005f73]">finding those hidden issues that could impact user experience</span> and collaborating with developers to create robust solutions.
+              </p>
+              
+              <div class="bg-blue-50 rounded-xl p-5 mt-8 border-l-4 border-[#005f73]">
+                <div class="flex items-start">
+                  <i class="fas fa-lightbulb text-2xl text-yellow-500 mt-1 mr-4"></i>
+                  <div>
+                    <h4 class="font-bold text-[#005f73] mb-2">My Philosophy</h4>
+                    <p class="text-gray-700">
+                      "Quality is not an act, it's a habit. Every test case I write, every bug I report, contributes to building software that users can trust completely."
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Why Choose Me Grid -->
+        <div class="fade-in">
+          <div class="bg-white rounded-2xl shadow-xl p-8">
+            <h3 class="text-2xl font-bold text-[#005f73] mb-8 text-center">Why HR Should Consider Me</h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-[#005f73] rounded-lg flex items-center justify-center text-white mr-4">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <h4 class="font-bold text-lg text-[#005f73]">Attention to Detail</h4>
+                </div>
+                <p class="text-gray-600">
+                  Meticulous in test case design and execution. I don't just test for "what works" but "what could break" under various scenarios.
+                </p>
+              </div>
+              
+              <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-[#005f73] rounded-lg flex items-center justify-center text-white mr-4">
+                    <i class="fas fa-comments"></i>
+                  </div>
+                  <h4 class="font-bold text-lg text-[#005f73]">Clear Communication</h4>
+                </div>
+                <p class="text-gray-600">
+                  Excellent at documenting issues and collaborating with teams. My bug reports include clear steps, screenshots, and severity assessments.
+                </p>
+              </div>
+              
+              <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-[#005f73] rounded-lg flex items-center justify-center text-white mr-4">
+                    <i class="fas fa-project-diagram"></i>
+                  </div>
+                  <h4 class="font-bold text-lg text-[#005f73]">Project Management Edge</h4>
+                </div>
+                <p class="text-gray-600">
+                  Unique combination of QA skills with PM experience. I understand deadlines, resource constraints, and business priorities.
+                </p>
+              </div>
+              
+              <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-shadow duration-300">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-[#005f73] rounded-lg flex items-center justify-center text-white mr-4">
+                    <i class="fas fa-rocket"></i>
+                  </div>
+                  <h4 class="font-bold text-lg text-[#005f73]">Quick Learner</h4>
+                </div>
+                <p class="text-gray-600">
+                  Adapt quickly to new tools and technologies. Eager to expand my skills into automation testing and performance testing.
+                </p>
+              </div>
+            </div>
+            
+            <!-- CTA Kecil -->
+            <div class="mt-10 text-center">
+              <a href="#contact" 
+                 class="inline-flex items-center bg-gradient-to-r from-[#005f73] to-[#0077b6] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                <i class="fas fa-handshake mr-2"></i>
+                Let's Discuss Opportunities
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- QA COMPONENT -->
+<div id="qa-component"></div>
+
+<!-- Skill Component -->
+ <div id="skill-component"></div>
+
+<!-- Project Experience -->
+ <div id="project-component"></div>
+
+ <!-- Contact Component -->
+<div id="contact-component"></div>
+
+<script src="./js/script.js"></script>
+<script src="./js/loadComponents.js"></script>
+
+
+<link rel="stylesheet" href="css/style.css">
